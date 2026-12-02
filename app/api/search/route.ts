@@ -1,18 +1,16 @@
 import { NextResponse } from 'next/server';
 import { searchPosts } from '@/lib/blog';
 
+export const dynamic = 'force-dynamic'; // reads request.url (query string)
+
 export async function GET(request: Request) {
   try {
     // Extract search query from URL parameters
     const url = new URL(request.url);
-    const searchQuery = url.searchParams.get('q') || '';
-    
-    console.log('API search request received for query:', searchQuery);
+    const searchQuery = (url.searchParams.get('q') || '').slice(0, 100);
     
     // Execute search
     const results = await searchPosts(searchQuery);
-    
-    console.log(`API search returned ${results.length} results`);
     
     // Return search results with more complete data
     return NextResponse.json({
@@ -36,7 +34,7 @@ export async function GET(request: Request) {
   } catch (error) {
     console.error('Search API error:', error);
     return NextResponse.json(
-      { error: 'Failed to search posts', details: String(error) },
+      { error: 'Failed to search posts' },
       { status: 500 }
     );
   }

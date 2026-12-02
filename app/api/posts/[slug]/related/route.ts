@@ -12,7 +12,7 @@ export async function GET(
     }
 
     const url = new URL(request.url);
-    const count = parseInt(url.searchParams.get('count') || '3', 10);
+    const count = Math.min(Math.max(parseInt(url.searchParams.get('count') || '3', 10) || 3, 1), 12);
 
     // Get posts with the same category, excluding the current post
     const sameCategoryPosts = posts.filter(p =>

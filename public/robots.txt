@@ -1,11 +1,160 @@
-# *
-User-agent: *
+# Googlebot
+User-agent: Googlebot
 Allow: /
+Disallow: /admin
+Disallow: /private-page
+Disallow: /api/
+
+# Googlebot-Image
+User-agent: Googlebot-Image
+Allow: /
+Disallow: /admin
+Disallow: /private-page
+Disallow: /api/
+
+# Googlebot-News
+User-agent: Googlebot-News
+Allow: /
+Disallow: /admin
+Disallow: /private-page
+Disallow: /api/
+
+# Googlebot-Video
+User-agent: Googlebot-Video
+Allow: /
+Disallow: /admin
+Disallow: /private-page
+Disallow: /api/
+
+# Google-InspectionTool
+User-agent: Google-InspectionTool
+Allow: /
+Disallow: /admin
+Disallow: /private-page
+Disallow: /api/
+
+# Mediapartners-Google
+User-agent: Mediapartners-Google
+Allow: /
+Disallow: /admin
+Disallow: /private-page
+Disallow: /api/
+
+# AdsBot-Google
+User-agent: AdsBot-Google
+Allow: /
+Disallow: /admin
+Disallow: /private-page
+Disallow: /api/
+
+# AdsBot-Google-Mobile
+User-agent: AdsBot-Google-Mobile
+Allow: /
+Disallow: /admin
+Disallow: /private-page
+Disallow: /api/
+
+# Storebot-Google
+User-agent: Storebot-Google
+Allow: /
+Disallow: /admin
+Disallow: /private-page
+Disallow: /api/
+
+# bingbot
+User-agent: bingbot
+Allow: /
+Disallow: /admin
+Disallow: /private-page
+Disallow: /api/
+
+# BingPreview
+User-agent: BingPreview
+Allow: /
+Disallow: /admin
+Disallow: /private-page
+Disallow: /api/
+
+# DuckDuckBot
+User-agent: DuckDuckBot
+Allow: /
+Disallow: /admin
+Disallow: /private-page
+Disallow: /api/
+
+# Slurp
+User-agent: Slurp
+Allow: /
+Disallow: /admin
+Disallow: /private-page
+Disallow: /api/
+
+# facebookexternalhit
+User-agent: facebookexternalhit
+Allow: /
+Disallow: /admin
+Disallow: /private-page
+Disallow: /api/
+
+# Facebot
+User-agent: Facebot
+Allow: /
+Disallow: /admin
+Disallow: /private-page
+Disallow: /api/
+
+# Twitterbot
+User-agent: Twitterbot
+Allow: /
+Disallow: /admin
+Disallow: /private-page
+Disallow: /api/
+
+# LinkedInBot
+User-agent: LinkedInBot
+Allow: /
+Disallow: /admin
+Disallow: /private-page
+Disallow: /api/
+
+# Slackbot
+User-agent: Slackbot
+Allow: /
+Disallow: /admin
+Disallow: /private-page
+Disallow: /api/
+
+# Slack-ImgProxy
+User-agent: Slack-ImgProxy
+Allow: /
+Disallow: /admin
+Disallow: /private-page
+Disallow: /api/
+
+# WhatsApp
+User-agent: WhatsApp
+Allow: /
+Disallow: /admin
+Disallow: /private-page
+Disallow: /api/
+
+# TelegramBot
+User-agent: TelegramBot
+Allow: /
+Disallow: /admin
+Disallow: /private-page
+Disallow: /api/
+
+# Discordbot
+User-agent: Discordbot
+Allow: /
+Disallow: /admin
+Disallow: /private-page
+Disallow: /api/
 
 # *
 User-agent: *
-Disallow: /admin
-Disallow: /private-page
+Disallow: /
 
 # Host
 Host: https://blog.pythonforall.com
